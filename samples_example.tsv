@@ -1,0 +1,4 @@
+sample_id	source	gff_path	faa_path
+SARS_CoV2	GCF_009858895.2	-	-
+SARS_CoV1	GCF_000864885.1	-	-
+MERS_CoV	GCF_000901155.1	-	-

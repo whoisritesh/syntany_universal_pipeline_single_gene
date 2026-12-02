@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+raw_data/
+work/
+*.dmnd
+*.faa
+*.fna
+*.gff
+*.gff3
+*.pep
+*.last
+*.filtered
+*.zip
+*.tar.gz
