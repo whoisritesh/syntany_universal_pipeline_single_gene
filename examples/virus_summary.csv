@@ -1,0 +1,3 @@
+Query,Subject,Query_Genes,Subject_Genes,Total_Syntenic_Anchors,Unique_Query_Conserved,Unique_Query_Conserved_Pct,Unique_Subject_Conserved,Unique_Subject_Conserved_Pct,Syntenic_Blocks,Largest_Block_Genes,Syntenic_Depth
+SARS_CoV2,SARS_CoV1,11,13,9,9,81.82,9,69.23,1,9,1:1
+SARS_CoV1,MERS_CoV,13,10,4,4,30.77,4,40.0,1,4,1:1

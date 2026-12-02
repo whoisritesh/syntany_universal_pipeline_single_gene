@@ -1,0 +1,3 @@
+Query,Subject,Query_Genes,Subject_Genes,Total_Syntenic_Anchors,Unique_Query_Conserved,Unique_Query_Conserved_Pct,Unique_Subject_Conserved,Unique_Subject_Conserved_Pct,Syntenic_Blocks,Largest_Block_Genes,Syntenic_Depth
+Ecoli_K12,Shigella_2a,4286,4313,3117,3116,72.7,3115,72.22,26,536,1:1
+Shigella_2a,Salmonella_LT2,4313,4452,2771,2719,63.04,2736,61.46,41,454,1:1
